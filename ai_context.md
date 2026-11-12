@@ -1,5 +1,14 @@
 # AI Context — finance research experiments (updated 2026-08-13, Phase AO registered: v1 tape review "big brother review" — weekly corrections ledger, observation-only; plus E033 news-blackout pre-reg on `main`.)
 
+## 2026-09-29 — Working pattern for the next session (Cursor agent, Fiyin's instruction)
+
+When work resumes, follow `brain-box/meta/working-pattern.md`: one work
+board, reviews in `.agent-reviews/`, a non-Claude reviewer on real
+decisions. Claude Code leads the trading view and reviews every
+hypothesis, pre-registration and risk decision; the Cursor agent owns
+code, data and runs. Set the project up with the five steps in that
+page first.
+
 ## 2026-08-13 — Phase AO registered: v1 tape review ("big brother review"), M001 lane
 
 New standing observational program on `multi-agent-ensemble`

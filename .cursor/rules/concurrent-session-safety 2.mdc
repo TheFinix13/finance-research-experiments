@@ -1,0 +1,62 @@
+---
+description: Guard against concurrent Cursor sessions clobbering shared state files (ai_context.md, EXPERIMENTS.md, evolution_ledger.md) in this repo
+alwaysApply: true
+---
+
+# Concurrent-session safety
+
+Canonical protocol: `/Users/the1finix/Documents/GitHub/brain-box/agents/concurrent-session-safety.md`.
+
+This repo hosts both the six-study E0xx research lane and the M001
+multi-agent-ensemble program, which have run as **separate concurrent
+Cursor sessions on the same working tree** (confirmed 2026-07-01: an
+E011-E016 sweep session and an M001 v1/v2-reframe session both edited
+`ai_context.md` and `EXPERIMENTS.md` in the same window). Git does not
+protect you here: no branch divergence, just a race on one working tree,
+and `git commit` can silently discard the other session's edits.
+
+Before editing or committing any of `ai_context.md`, `EXPERIMENTS.md`,
+`DATA_LEDGER.md`, or `programs/M001_multi_agent_ensemble/.../evolution_ledger.md`:
+
+1. Re-read the file fresh immediately before editing — don't trust an
+   earlier-session copy.
+2. Prefer additive edits (new table row / new section) over rewriting an
+   existing section.
+3. Never `git add -A` / `git add .` — stage explicit paths only, and
+   never sweep up files you don't recognize as your own session's work
+   (e.g. another program's in-flight report template).
+4. Before committing, run `git diff --cached <file>` and confirm every
+   line is yours; unrecognized content means another session is active
+   — stop and reconcile by hand, don't overwrite.
+5. Commit in small units rather than one end-of-session batch.
+6. Check `git log --oneline -5` at session start — a same-day commit
+   from a program you're not touching is a signal another session may
+   be live right now.
+
+## Session claim ritual (added 2026-07-14)
+
+The canonical protocol now includes a session-claim mechanism — full
+detail in `agents/concurrent-session-safety.md` §1–§2 (brain-box).
+
+At session start, in EVERY repo this session will write to (this repo,
+and siblings like `multi-pair-trading-agent` or brain-box if you'll log
+there):
+
+1. `git status --short` + `git log --oneline -5` — unrecognized
+   uncommitted work (e.g. another lane's in-flight E0xx or M001
+   artifacts) or same-day unrelated commits = another session; treat
+   foreign paths as untouchable (never clean/stash/commit/revert them).
+2. Read `.sessions/` claim files; overlapping scope → narrower claim
+   wins the contested paths; genuine same-file conflict → ask the user.
+   Spine files (`ai_context.md`, `EXPERIMENTS.md`) stay shared under
+   append-only etiquette — list them in scope as "(append-only)".
+3. Drop your own claim: `.sessions/<date>_<topic>.md` (started-at,
+   anchor, topic, write-scope, status). Mark done or delete at session
+   end. `.sessions/` is gitignored (README inside has the format).
+
+Never commit another session's uncommitted work even if it looks
+finished. If a file changes under you mid-session, stop, snapshot your
+version, three-way diff, and hand both-touched hunks to the user — never
+guess-merge.
+
+See also: `/Users/the1finix/Documents/GitHub/brain-box/.cursor/rules/concurrent-session-safety.mdc`

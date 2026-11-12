@@ -114,3 +114,6 @@ Calibration commit policy: bump only via a commit that re-runs
 `calibrate_against_fills(symbol, ...)` and `write_calibration_file(...)`
 on the VM; prior values stay in git history (`09` §6).
 
+
+## 2026-10-28 addition (Claude Code, trading-ops)
+Intraday cache added in `data/parquet_intraday_2026-10-28/` (see its MANIFEST.md): USDCAD H1 2015-2024 (was not cached), GBPUSD H1 2022-2024 (old cache stopped 2021-12-31), EURUSD H1 2026-06-10 to 2026-09-30 (post-sealed refresh), M15 for GBPUSD 2022-2024 and USDCAD 2015-2024 when the background fetch finishes. Status of every new slice: **pristine**. GBPUSD and USDCAD 2025 onward and EURUSD 2025-01-01 to 2026-06-09 stay sealed and were not fetched.
