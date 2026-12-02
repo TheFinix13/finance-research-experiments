@@ -1,0 +1,82 @@
+{
+ "AUDUSD_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "AUDUSD_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "EURJPY_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "EURJPY_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "EURUSD_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "EURUSD_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "GBPUSD_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "GBPUSD_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "NZDUSD_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "NZDUSD_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "USDCAD_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "USDCAD_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "USDCHF_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "USDCHF_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "USDJPY_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "USDJPY_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "XAGUSD_H1": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "XAGUSD_H4": {
+  "rows_before_true_intraday": 933,
+  "true_intraday_from": "2021-07-02"
+ },
+ "XAUUSD_H1": {
+  "rows_before_true_intraday": 971,
+  "true_intraday_from": "2017-02-27"
+ },
+ "XAUUSD_H4": {
+  "rows_before_true_intraday": 971,
+  "true_intraday_from": "2017-02-27"
+ }
+}
