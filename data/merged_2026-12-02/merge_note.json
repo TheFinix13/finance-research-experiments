@@ -1,0 +1,19 @@
+{
+ "written": "2026-12-02",
+ "purpose": "v2 round-1 card (session player): one full GBPUSD H1 series",
+ "sources": [
+  {
+   "path": "/Users/the1finix/Documents/GitHub/multi-pair-trading-agent/data/parquet/GBPUSD_H1.parquet",
+   "sha256": "8cbb9fbe41765f2872602a6ca279f6822a20aacfa2eaa2e24b8bb20d5e36f26f",
+   "last": "2021-12-31 00:00:00+00:00"
+  },
+  {
+   "path": "/Users/the1finix/Documents/GitHub/finance-research-experiments/data/parquet_intraday_2026-10-28/GBPUSD_H1_2022-01-01_2025-01-01.parquet",
+   "sha256": "acbe2ad0db11e57aa7cc0e044f8f75c2f6795171f25d1cd0678c369fe0a4cab9",
+   "first": "2022-01-02 22:00:00+00:00"
+  }
+ ],
+ "join_gap_hours": 70.0,
+ "rows": 62334,
+ "provenance": "Dukascopy BID candles on both sides (single feed; concatenation, not a mix)"
+}
