@@ -1,8 +1,10 @@
 # E034 — Scheduled-news price-process characterisation (EURUSD M5)
 
-Status: **DRAFT, not yet pre-registered.** Awaiting user sign-off; the
-pre-registration commit locks §3–§6 and must land before any number in
-§4 is computed.
+Status: **PRE-REGISTERED 2026-12-02.** User sign-off: Fiyin approved the
+round-2 programme on 2026-12-02 ("FRE home and round 2" plan; product repo
+`docs/v2-revival/10_ROUND2_BENCH.md` §3.1 names E034 as the first lane and
+records the sign-off). This commit locks §3–§6; no number in §4 has been
+computed at the time of this commit.
 
 Follows `PROTOCOL_DISCIPLINE.md` in full. Register a `planned` row in
 `EXPERIMENTS.md` at the pre-registration commit; add the

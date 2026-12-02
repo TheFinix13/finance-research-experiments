@@ -127,6 +127,19 @@ candidates for the agent's validation chain only.
 |---|---|---|---|---|
 | E033 | Scheduled-news blackout / pre-event de-risking | [E033_scheduled_news_blackout](experiments/E033_scheduled_news_blackout/) | `b62eae1` (2026-08-13) | **DEAD — stopped at Stage 1 2026-08-19, 0/30 cells `stage1_alive`** (13 underpowered, 13 dead, 4 USDCAD Family-B `parked_low_yield`). Tight ±30–240 min entry windows barely fire (n=6–25); `event_day` engages and is dead on all three symbols. Family B (flatten/BE 4h/8h pre-event) engages (69–88 trades/symbol) and is dead on EURUSD/GBPUSD — touched news fills are net WINNERS (EURUSD ±30 min = 7/7 at +1.50R). AD.2 prior confirmed on the deployed cell. No Phase-3 wiring. Zero OOS cost. |
 
+## 2026-12-02 news price-process campaign (E034)
+
+Raised by the v2 round-1 close-out (product repo
+`docs/v2-revival/10_ROUND2_BENCH.md`): every chart-pattern family is dead
+and the news lane carries the programme's only positive residue (E033's
+touched fills 7/7 at +1.50R). E034 changes the estimand from strategy to
+price process — descriptive only, no trades, no R, no Sharpe; its sole
+downstream uses are a future size-down input and the E035 gate.
+
+| ID | Short name | Repo folder | Pre-reg | Notes |
+|---|---|---|---|---|
+| E034 | Scheduled-news price-process characterisation (EURUSD M5) | [E034_news_price_process](experiments/E034_news_price_process/) | this commit (2026-12-02) | **planned** — §3–§6 locked at this commit; Stage 1 (matched-control RV / range / excursion / jump / persistence on the frozen 349-event calendar) not yet run. E035 opens only if H1 AND H3 survive per §6. |
+
 ## M001 program gates (cross-registry visibility)
 
 M001 gate protocols live under `programs/M001_multi_agent_ensemble/experiments/`;
