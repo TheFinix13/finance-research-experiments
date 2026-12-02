@@ -1,0 +1,359 @@
+name,path,description,digits,contract_size,volume_min,volume_step,spread_now,swap_long,swap_short,swap_mode,trade_mode,currency_base,currency_profit,visible
+BCHUSDm,Standard\Crypto\BCHUSDm,Bitcoin Cash vs US Dollar,2,1.0,0.1,0.01,0,-4.7,0.0,1,0,BCH,USD,False
+BTCJPYm,Standard\Crypto\BTCJPYm,Bitcoin vs Japanese Yen,0,1.0,0.01,0.01,0,-2299.9,-4619.4,1,3,BTC,JPY,False
+BTCUSDm,Standard\Crypto\BTCUSDm,Bitcoin vs US Dollar,2,1.0,0.01,0.01,640,-1438.8,0.0,1,4,BTC,USD,True
+ETHUSDm,Standard\Crypto\ETHUSDm,Ethereum vs US Dollar,2,1.0,0.1,0.01,100,-40.6,0.0,1,4,ETH,USD,True
+LTCUSDm,Standard\Crypto\LTCUSDm,Litecoin vs US Dollar,2,1.0,0.1,0.01,0,-1.0,0.0,1,0,LTC,USD,False
+XRPUSDm,Standard\Crypto\XRPUSDm,Ripple vs US Dollar,5,1.0,20.0,10.0,0,-22.3,0.0,1,0,XRP,USD,False
+AAVEUSDm,Standard\Crypto\AAVEUSDm,Aave Token vs US Dollar,2,1.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+BATUSDm,Standard\Crypto\BATUSDm,Basic Attention Token vs US Dollar,5,500.0,0.01,0.01,0,0.0,0.0,0,0,BAT,USD,False
+LINKUSDm,Standard\Crypto\LINKUSDm,ChainLink Token vs US Dollar,3,10.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+SNXUSDm,Standard\Crypto\SNXUSDm,Synthetix Network Token vs US Dollar,4,10.0,0.01,0.01,0,0.0,0.0,0,0,SNX,USD,False
+SOLUSDm,Standard\Crypto\SOLUSDm,Solana Token vs US Dollar,4,10.0,0.01,0.01,0,0.0,0.0,0,0,SOL,USD,False
+UNIUSDm,Standard\Crypto\UNIUSDm,Uniswap Token vs US Dollar,3,10.0,0.01,0.01,0,0.0,0.0,0,0,UNI,USD,False
+ADAUSDm,Standard\Crypto\ADAUSDm,Cardano Token vs US Dollar,5,1000.0,0.01,0.01,0,0.0,0.0,0,0,ADA,USD,False
+BNBUSDm,Standard\Crypto\BNBUSDm,BNB Token vs US Dollar,3,10.0,0.01,0.01,0,0.0,0.0,0,0,BNB,USD,False
+DOTUSDm,Standard\Crypto\DOTUSDm,Polkadot Token vs US Dollar,4,100.0,0.01,0.01,0,0.0,0.0,0,0,DOT,USD,False
+ENJUSDm,Standard\Crypto\ENJUSDm,Enjin Coin Token vs US Dollar,5,1000.0,0.01,0.01,0,0.0,0.0,0,0,ENJ,USD,False
+FILUSDm,Standard\Crypto\FILUSDm,Filecoin Token vs US Dollar,4,50.0,0.01,0.01,0,0.0,0.0,0,0,FIL,USD,False
+XTZUSDm,Standard\Crypto\XTZUSDm,Tezos Token vs US Dollar,5,500.0,0.01,0.01,0,0.0,0.0,0,0,XTZ,USD,False
+1INCHUSDm,Standard\Crypto\1INCHUSDm,1inch Token vs US Dollar,5,500.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+CAKEUSDm,Standard\Crypto\CAKEUSDm,PancakeSwap Token vs US Dollar,4,100.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+COMPUSDm,Standard\Crypto\COMPUSDm,Compound Token vs US Dollar,3,5.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+DOGEUSDm,Standard\Crypto\DOGEUSDm,Dogecoin Token vs US Dollar,6,5000.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+HBARUSDm,Standard\Crypto\HBARUSDm,Hedera Hashgraph Token vs US Dollar,6,2000.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+HTUSDm,Standard\Crypto\HTUSDm,Huobi Token vs US Dollar,4,100.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+IOSTUSDm,Standard\Crypto\IOSTUSDm,IOSToken vs US Dollar,7,5000.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+MANAUSDm,Standard\Crypto\MANAUSDm,Decentraland Token vs US Dollar,6,1000.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+MATICUSDm,Standard\Crypto\MATICUSDm,Polygon Token vs US Dollar,6,2000.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+THETAUSDm,Standard\Crypto\THETAUSDm,Theta Network Token vs US Dollar,5,500.0,0.01,0.01,0,0.0,0.0,0,0,USD,USD,False
+BTCUSDTm,Standard\Crypto\BTCUSDTm,Bitcoin vs US Dollar Tether,2,1.0,0.01,0.01,0,-1438.8,0.0,1,4,TET,TET,False
+ETHBTCm,Standard\Crypto\ETHBTCm,Ethereum vs Bitcoin,6,100.0,0.01,0.01,0,-0.4,-1.9,1,4,BTC,BTC,False
+BTCAUDm,Standard\CryptoCross\BTCAUDm,Bitcoin vs Australian Dollar,1,1.0,0.5,0.5,0,-215.7,-163.1,1,3,BTC,AUD,False
+BTCCNHm,Standard\CryptoCross\BTCCNHm,Bitcoin vs offshore Chinese Renminbi,1,1.0,0.5,0.5,0,-963.3,-1672.5,1,3,BTC,CNH,False
+BTCTHBm,Standard\CryptoCross\BTCTHBm,Bitcoin vs Thai Baht,0,1.0,0.5,0.5,0,-488.7,-715.4,1,3,BTC,THB,False
+BTCXAGm,Standard\CryptoCross\BTCXAGm,Bitcoin vs Silver,3,1.0,0.5,0.5,0,-323.2,-666.7,1,3,BTC,XAG,False
+BTCXAUm,Standard\CryptoCross\BTCXAUm,Bitcoin vs Gold,5,1.0,0.01,0.01,0,-391.0,-976.9,1,3,BTC,XAU,False
+BTCZARm,Standard\CryptoCross\BTCZARm,Bitcoin vs South African Rand,0,1.0,0.5,0.5,0,-251.4,-190.0,1,3,BTC,ZAR,False
+UKOILm,Standard\Energies\UKOILm,Crude Oil Brent,3,1000.0,0.01,0.01,0,0.0,-127.9,1,4,USD,USD,False
+USOILm,Standard\Energies\USOILm,Crude Oil,3,1000.0,0.01,0.01,0,0.0,-52.8,1,4,USD,USD,False
+XNGUSDm,Standard\Energies\XNGUSDm,Natural Gas vs US Dollar,4,10000.0,0.01,0.01,0,0.0,-219.7,1,4,USD,USD,False
+AUDCADm,Standard\Forex\AUDCADm,Australian Dollar vs Canadian Dollar,5,100000.0,0.01,0.01,0,0.0,-7.8,1,4,AUD,CAD,False
+AUDCHFm,Standard\Forex\AUDCHFm,Australian Dollar vs Swiss Franc,5,100000.0,0.01,0.01,0,0.0,-8.5,1,4,AUD,CHF,False
+AUDCZKm,Standard\Forex\AUDCZKm,Australian Dollar vs Czech Koruna,4,100000.0,0.01,0.01,0,-31.2,-13.4,1,0,AUD,CZK,False
+AUDDKKm,Standard\Forex\AUDDKKm,Australian Dollar vs Danish Krona,5,100000.0,0.01,0.01,0,0.0,-41.2,1,4,AUD,DKK,False
+AUDHUFm,Standard\Forex\AUDHUFm,Australian Dollar vs Forint,3,100000.0,0.01,0.01,0,0.0,0.0,1,0,AUD,HUF,False
+AUDJPYm,Standard\Forex\AUDJPYm,Australian Dollar vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-2.2,1,4,AUD,JPY,False
+AUDMXNm,Standard\Forex\AUDMXNm,Australian Dollar vs Mexican Peso,5,100000.0,0.01,0.01,0,-233.7,0.0,1,4,AUD,MXN,False
+AUDNOKm,Standard\Forex\AUDNOKm,Australian Dollar vs Norwegian Krona,5,100000.0,0.01,0.01,0,-3.1,-18.4,1,4,AUD,NOK,False
+AUDNZDm,Standard\Forex\AUDNZDm,Australian Dollar vs New Zealand Dollar,5,100000.0,0.01,0.01,0,0.0,-9.0,1,4,AUD,NZD,False
+AUDPLNm,Standard\Forex\AUDPLNm,Australian Dollar vs Zloty,5,100000.0,0.01,0.01,0,0.0,-27.9,1,4,AUD,PLN,False
+AUDSEKm,Standard\Forex\AUDSEKm,Australian Dollar vs Swedish Krona,5,100000.0,0.01,0.01,0,0.0,-64.5,1,4,AUD,SEK,False
+AUDSGDm,Standard\Forex\AUDSGDm,Australian Dollar vs Singapore Dollar,5,100000.0,0.01,0.01,0,0.0,-9.0,1,4,AUD,SGD,False
+AUDTRYm,Standard\Forex\AUDTRYm,Australian Dollar vs New Turkish Lira,5,100000.0,0.01,0.01,0,-1441.04,-192.82,1,3,AUD,TRY,False
+AUDUSDm,Standard\Forex\AUDUSDm,Australian Dollar vs US Dollar,5,100000.0,0.01,0.01,0,0.0,-2.4,1,4,AUD,USD,False
+AUDZARm,Standard\Forex\AUDZARm,Australian Dollar vs South African Rand,5,100000.0,0.01,0.01,0,-215.0,0.0,1,4,AUD,ZAR,False
+CADCHFm,Standard\Forex\CADCHFm,Canadian Dollar vs Swiss Franc,5,100000.0,0.01,0.01,0,0.0,-4.8,1,4,CAD,CHF,False
+CADCZKm,Standard\Forex\CADCZKm,Canadian Dollar vs Czech Koruna,4,100000.0,0.01,0.01,0,-30.0,-9.8,1,0,CAD,CZK,False
+CADJPYm,Standard\Forex\CADJPYm,Canadian Dollar vs Japanese Yen,3,100000.0,0.01,0.01,0,-0.7,-1.5,1,4,CAD,JPY,False
+CADMXNm,Standard\Forex\CADMXNm,Canadian Dollar vs Mexican Peso,5,100000.0,0.01,0.01,0,-233.7,0.0,1,4,CAD,MXN,False
+CADNOKm,Standard\Forex\CADNOKm,Canadian Dollar vs Norwegian Krona,5,100000.0,0.01,0.01,0,-81.7,0.0,1,4,CAD,NOK,False
+CADPLNm,Standard\Forex\CADPLNm,Canadian Dollar vs Zloty,5,100000.0,0.01,0.01,0,-27.9,0.0,1,4,CAD,PLN,False
+CADTRYm,Standard\Forex\CADTRYm,Canadian Dollar vs New Turkish Lira,5,100000.0,0.01,0.01,0,-1552.58,-240.68,1,3,CAD,TRY,False
+CHFDKKm,Standard\Forex\CHFDKKm,Swiss Franc vs Danish Krona,5,100000.0,0.01,0.01,0,-59.1,0.0,1,4,CHF,DKK,False
+CHFHUFm,Standard\Forex\CHFHUFm,Swiss Franc vs Forint,3,100000.0,0.01,0.01,0,0.0,0.0,1,0,CHF,HUF,False
+CHFJPYm,Standard\Forex\CHFJPYm,Swiss Franc vs Japanese Yen,3,100000.0,0.01,0.01,0,-8.8,0.0,1,4,CHF,JPY,False
+CHFMXNm,Standard\Forex\CHFMXNm,Swiss Franc vs Mexican Peso,5,100000.0,0.01,0.01,0,-467.3,0.0,1,4,CHF,MXN,False
+CHFNOKm,Standard\Forex\CHFNOKm,Swiss Franc vs Norwegian Krona,5,100000.0,0.01,0.01,0,-163.4,0.0,1,4,CHF,NOK,False
+CHFPLNm,Standard\Forex\CHFPLNm,Swiss Franc vs Zloty,5,100000.0,0.01,0.01,0,-55.8,0.0,1,4,CHF,PLN,False
+CHFSEKm,Standard\Forex\CHFSEKm,Swiss Franc vs Swedish Krona,5,100000.0,0.01,0.01,0,-86.9,0.0,1,4,CHF,SEK,False
+CHFSGDm,Standard\Forex\CHFSGDm,Swiss Franc vs Singapore Dollar,5,100000.0,0.01,0.01,0,-9.7,0.0,1,4,CHF,SGD,False
+CHFTRYm,Standard\Forex\CHFTRYm,Swiss Franc vs New Turkish Lira,5,100000.0,0.01,0.01,0,-3280.49,-347.04,1,3,CHF,TRY,False
+CHFZARm,Standard\Forex\CHFZARm,Swiss Franc vs South African Rand,5,100000.0,0.01,0.01,0,-430.0,0.0,1,4,CHF,ZAR,False
+CZKPLNm,Standard\Forex\CZKPLNm,Czech Koruna vs Zloty,5,100000.0,0.01,0.01,0,-1.14,-1.18,1,0,CZK,PLN,False
+DKKCZKm,Standard\Forex\DKKCZKm,Danish Krona vs Czech Koruna,4,100000.0,0.01,0.01,0,-8.6,-4.4,1,0,DKK,CZK,False
+DKKHUFm,Standard\Forex\DKKHUFm,Danish Krona vs Forint,3,100000.0,0.01,0.01,0,-35.8,-28.2,1,0,DKK,HUF,False
+DKKJPYm,Standard\Forex\DKKJPYm,Danish Krona vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-6.9,1,4,DKK,JPY,False
+DKKPLNm,Standard\Forex\DKKPLNm,Danish Krona vs Zloty,5,100000.0,0.01,0.01,0,-27.9,0.0,1,4,DKK,PLN,False
+DKKSGDm,Standard\Forex\DKKSGDm,Danish Krona vs Singapore Dollar,5,100000.0,0.01,0.01,0,-0.1,-0.5,1,4,DKK,SGD,False
+DKKZARm,Standard\Forex\DKKZARm,Danish Krona vs South African Rand,5,100000.0,0.01,0.01,0,-75.8,0.0,1,4,DKK,ZAR,False
+DXYm,Standard\Forex\DXYm,US Dollar Index,3,1000.0,0.01,0.01,0,-3.4,-7.5,1,4,USD,USD,False
+EURAUDm,Standard\Forex\EURAUDm,Euro vs Australian Dollar,5,100000.0,0.01,0.01,0,-12.7,0.0,1,4,EUR,AUD,False
+EURCADm,Standard\Forex\EURCADm,Euro vs Canadian Dollar,5,100000.0,0.01,0.01,0,-1.0,-2.4,1,4,EUR,CAD,False
+EURCHFm,Standard\Forex\EURCHFm,Euro vs Swiss Franc,5,100000.0,0.01,0.01,0,0.0,-7.8,1,4,EUR,CHF,False
+EURCZKm,Standard\Forex\EURCZKm,Euro vs Czech Koruna,4,100000.0,0.01,0.01,0,-38.3,0.0,1,0,EUR,CZK,False
+EURDKKm,Standard\Forex\EURDKKm,Euro vs Danish Krona,5,100000.0,0.01,0.01,0,0.0,-29.5,1,4,EUR,DKK,False
+EURGBPm,Standard\Forex\EURGBPm,Euro vs Great Britain Pound,5,100000.0,0.01,0.01,0,-4.3,0.0,1,4,EUR,GBP,False
+EURHKDm,Standard\Forex\EURHKDm,Euro vs Hong Kong Dollar,5,100000.0,0.01,0.01,0,-28.2,-6.0,1,3,EUR,HKD,False
+EURHUFm,Standard\Forex\EURHUFm,Euro vs Forint,3,100000.0,0.01,0.01,0,-123.15,-101.9,1,0,EUR,HUF,False
+EURJPYm,Standard\Forex\EURJPYm,Euro vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-8.8,1,4,EUR,JPY,False
+EURMXNm,Standard\Forex\EURMXNm,Euro vs Mexican Peso,5,100000.0,0.01,0.01,0,-250.3,0.0,1,4,EUR,MXN,False
+EURNOKm,Standard\Forex\EURNOKm,Euro vs Norwegian Krona,5,100000.0,0.01,0.01,0,-81.7,0.0,1,4,EUR,NOK,False
+EURNZDm,Standard\Forex\EURNZDm,Euro vs New Zealand Dollar,5,100000.0,0.01,0.01,0,-4.7,-1.7,1,4,EUR,NZD,False
+EURPLNm,Standard\Forex\EURPLNm,Euro vs Zloty,5,100000.0,0.01,0.01,0,-27.9,0.0,1,4,EUR,PLN,False
+EURSEKm,Standard\Forex\EURSEKm,Euro vs Swedish Krona,5,100000.0,0.01,0.01,0,0.0,-45.6,1,4,EUR,SEK,False
+EURSGDm,Standard\Forex\EURSGDm,Euro vs Singapore Dollar,5,100000.0,0.01,0.01,0,0.0,-6.7,1,4,EUR,SGD,False
+EURTRYm,Standard\Forex\EURTRYm,Euro vs New Turkish Lira,5,100000.0,0.01,0.01,0,-1004.0,-192.9,1,3,EUR,TRY,False
+EURUSDm,Standard\Forex\EURUSDm,Euro vs US Dollar,5,100000.0,0.01,0.01,8,-5.5,0.0,1,4,EUR,USD,True
+EURZARm,Standard\Forex\EURZARm,Euro vs South African Rand,5,100000.0,0.01,0.01,0,-256.1,0.0,1,4,EUR,ZAR,False
+GBPAUDm,Standard\Forex\GBPAUDm,Great Britain Pound vs Australian Dollar,5,100000.0,0.01,0.01,0,-7.3,0.0,1,4,GBP,AUD,False
+GBPCADm,Standard\Forex\GBPCADm,Great Britain Pound vs Canadian Dollar,5,100000.0,0.01,0.01,0,0.0,-10.4,1,4,GBP,CAD,False
+GBPCHFm,Standard\Forex\GBPCHFm,Great Britain Pound vs Swiss Franc,5,100000.0,0.01,0.01,0,0.0,-13.8,1,4,GBP,CHF,False
+GBPCZKm,Standard\Forex\GBPCZKm,Great Britain Pound vs Czech Koruna,4,100000.0,0.01,0.01,0,-45.8,-11.2,1,0,GBP,CZK,False
+GBPDKKm,Standard\Forex\GBPDKKm,Great Britain Pound vs Danish Krona,5,100000.0,0.01,0.01,0,0.0,-57.0,1,4,GBP,DKK,False
+GBPHUFm,Standard\Forex\GBPHUFm,Great Britain Pound vs Forint,3,100000.0,0.01,0.01,0,-263.2,-200.2,1,0,GBP,HUF,False
+GBPILSm,Standard\Forex\GBPILSm,Great Britain Pound vs New Israeli Shekel,5,100000.0,0.01,0.01,0,0.0,-39.7,1,4,GBP,ILS,False
+GBPJPYm,Standard\Forex\GBPJPYm,Great Britain Pound vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-18.8,1,4,GBP,JPY,False
+GBPMXNm,Standard\Forex\GBPMXNm,Great Britain Pound vs Mexican Peso,5,100000.0,0.01,0.01,0,-233.7,0.0,1,4,GBP,MXN,False
+GBPNOKm,Standard\Forex\GBPNOKm,Great Britain Pound vs Norwegian Krona,5,100000.0,0.01,0.01,0,-34.2,-2.7,1,4,GBP,NOK,False
+GBPNZDm,Standard\Forex\GBPNZDm,Great Britain Pound vs New Zealand Dollar,5,100000.0,0.01,0.01,0,0.0,-11.5,1,4,GBP,NZD,False
+GBPPLNm,Standard\Forex\GBPPLNm,Great Britain Pound vs Zloty,5,100000.0,0.01,0.01,0,-3.3,-11.0,1,4,GBP,PLN,False
+GBPSEKm,Standard\Forex\GBPSEKm,Great Britain Pound vs Swedish Krona,5,100000.0,0.01,0.01,0,0.0,-91.2,1,4,GBP,SEK,False
+GBPSGDm,Standard\Forex\GBPSGDm,Great Britain Pound vs Singapore Dollar,5,100000.0,0.01,0.01,0,0.0,-13.3,1,4,GBP,SGD,False
+GBPTRYm,Standard\Forex\GBPTRYm,Great Britain Pound vs New Turkish Lira,5,100000.0,0.01,0.01,0,-1078.4,-242.8,1,3,GBP,TRY,False
+GBPUSDm,Standard\Forex\GBPUSDm,Great Britain Pound vs US Dollar,5,100000.0,0.01,0.01,10,-1.4,-1.4,1,4,GBP,USD,True
+GBPZARm,Standard\Forex\GBPZARm,Great Britain Pound vs South African Rand,5,100000.0,0.01,0.01,0,-215.2,0.0,1,4,GBP,ZAR,False
+HKDJPYm,Standard\Forex\HKDJPYm,Hong Kong Dollar vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-1.1,1,4,HKD,JPY,False
+HUFJPYm,Standard\Forex\HUFJPYm,Forint vs Japanese Yen,5,100000.0,0.01,0.01,0,0.0,0.0,1,0,HUF,JPY,False
+MXNJPYm,Standard\Forex\MXNJPYm,Mexican Peso vs Japanese Yen,4,100000.0,0.01,0.01,0,0.0,-196.0,1,4,MXN,JPY,False
+NOKDKKm,Standard\Forex\NOKDKKm,Norwegian Krona vs Danish Krona,5,100000.0,0.01,0.01,0,0.0,-29.5,1,4,NOK,DKK,False
+NOKJPYm,Standard\Forex\NOKJPYm,Norwegian Krona vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-13.4,1,4,NOK,JPY,False
+NOKSEKm,Standard\Forex\NOKSEKm,Norwegian Krona vs Swedish Krona,5,100000.0,0.01,0.01,0,0.0,-45.6,1,4,NOK,SEK,False
+NZDCADm,Standard\Forex\NZDCADm,New Zealand Dollar vs Canadian Dollar,5,100000.0,0.01,0.01,0,-0.1,-2.5,1,4,NZD,CAD,False
+NZDCHFm,Standard\Forex\NZDCHFm,New Zealand Dollar vs Swiss Franc,5,100000.0,0.01,0.01,0,0.0,-4.6,1,4,NZD,CHF,False
+NZDCZKm,Standard\Forex\NZDCZKm,New Zealand Dollar vs Czech Koruna,4,100000.0,0.01,0.01,0,-18.6,-2.2,1,0,NZD,CZK,False
+NZDDKKm,Standard\Forex\NZDDKKm,New Zealand Dollar vs Danish Krona,5,100000.0,0.01,0.01,0,0.0,-29.5,1,4,NZD,DKK,False
+NZDHUFm,Standard\Forex\NZDHUFm,New Zealand Dollar vs Forint,3,100000.0,0.01,0.01,0,-120.0,-90.0,1,0,NZD,HUF,False
+NZDJPYm,Standard\Forex\NZDJPYm,New Zealand Dollar vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-6.1,1,4,NZD,JPY,False
+NZDMXNm,Standard\Forex\NZDMXNm,New Zealand Dollar vs Mexican Peso,5,100000.0,0.01,0.01,0,-233.7,0.0,1,4,NZD,MXN,False
+NZDNOKm,Standard\Forex\NZDNOKm,New Zealand Dollar vs Norwegian Krona,5,100000.0,0.01,0.01,0,-81.7,0.0,1,4,NZD,NOK,False
+NZDPLNm,Standard\Forex\NZDPLNm,New Zealand Dollar vs Zloty,5,100000.0,0.01,0.01,0,-27.9,0.0,1,4,NZD,PLN,False
+NZDSEKm,Standard\Forex\NZDSEKm,New Zealand Dollar vs Swedish Krona,5,100000.0,0.01,0.01,0,0.0,-45.6,1,4,NZD,SEK,False
+NZDSGDm,Standard\Forex\NZDSGDm,New Zealand Dollar vs Singapore Dollar,5,100000.0,0.01,0.01,0,0.0,-6.7,1,4,NZD,SGD,False
+NZDTRYm,Standard\Forex\NZDTRYm,New Zealand Dollar vs New Turkish Lira,5,100000.0,0.01,0.01,0,-1237.22,-206.92,1,3,NZD,TRY,False
+NZDUSDm,Standard\Forex\NZDUSDm,New Zealand Dollar vs US Dollar,5,100000.0,0.01,0.01,0,-3.8,0.0,1,4,NZD,USD,False
+NZDZARm,Standard\Forex\NZDZARm,New Zealand Dollar vs South African Rand,5,100000.0,0.01,0.01,0,-215.0,0.0,1,4,NZD,ZAR,False
+PLNDKKm,Standard\Forex\PLNDKKm,Zloty vs Danish Krona,5,100000.0,0.01,0.01,0,0.0,-47.0,1,4,PLN,DKK,False
+PLNHUFm,Standard\Forex\PLNHUFm,Zloty vs Forint,4,100000.0,0.01,0.01,0,0.0,0.0,1,0,PLN,HUF,False
+PLNJPYm,Standard\Forex\PLNJPYm,Zloty vs Japanese Yen,4,100000.0,0.01,0.01,0,0.0,-110.1,1,4,PLN,JPY,False
+PLNSEKm,Standard\Forex\PLNSEKm,Zloty vs Swedish Krona,5,100000.0,0.01,0.01,0,0.0,-45.6,1,4,PLN,SEK,False
+SEKDKKm,Standard\Forex\SEKDKKm,Swedish Krona vs Danish Krona,5,100000.0,0.01,0.01,0,-0.9,-0.6,1,4,SEK,DKK,False
+SEKJPYm,Standard\Forex\SEKJPYm,Swedish Krona vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-7.1,1,4,SEK,JPY,False
+SEKPLNm,Standard\Forex\SEKPLNm,Swedish Krona vs Romanian Leu New,5,100000.0,0.01,0.01,0,0.0,0.0,1,0,SEK,PLN,False
+SGDHKDm,Standard\Forex\SGDHKDm,Singapore Dollar vs Hong Kong Dollar,5,100000.0,0.01,0.01,0,-40.4,0.0,1,4,SGD,HKD,False
+SGDJPYm,Standard\Forex\SGDJPYm,Singapore Dollar vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-8.2,1,4,SGD,JPY,False
+TRYDKKm,Standard\Forex\TRYDKKm,New Turkish Lira vs Danish Krona,4,100000.0,0.01,0.01,0,-0.2,-2.06,1,3,TRY,DKK,False
+TRYJPYm,Standard\Forex\TRYJPYm,New Turkish Lira vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,0.0,1,3,TRY,JPY,False
+TRYZARm,Standard\Forex\TRYZARm,New Turkish Lira vs South African Rand,5,100000.0,0.01,0.01,0,-10.15,-38.86,1,3,TRY,ZAR,False
+USDCADm,Standard\Forex\USDCADm,US Dollar vs Canadian Dollar,5,100000.0,0.01,0.01,16,0.0,-7.8,1,4,USD,CAD,True
+USDCHFm,Standard\Forex\USDCHFm,US Dollar vs Swiss Franc,5,100000.0,0.01,0.01,0,0.0,-10.4,1,4,USD,CHF,False
+USDCNHm,Standard\Forex\USDCNHm,US Dollar vs offshore Chinese Renminbi,5,100000.0,0.01,0.01,0,0.0,-59.3,1,4,USD,CNH,False
+USDCZKm,Standard\Forex\USDCZKm,US Dollar vs Czech Koruna,4,100000.0,0.01,0.01,0,-4.5,-1.4,1,0,USD,CZK,False
+USDDKKm,Standard\Forex\USDDKKm,US Dollar vs Danish Krona,5,100000.0,0.01,0.01,0,0.0,-44.2,1,4,USD,DKK,False
+USDHKDm,Standard\Forex\USDHKDm,US Dollar vs Hong Kong Dollar,5,100000.0,0.01,0.01,0,0.0,-42.5,1,4,USD,HKD,False
+USDILSm,Standard\Forex\USDILSm,US Dollar vs New Israeli Shekel,5,100000.0,0.01,0.01,0,0.0,-29.4,1,4,USD,ILS,False
+USDJPYm,Standard\Forex\USDJPYm,US Dollar vs Japanese Yen,3,100000.0,0.01,0.01,10,0.0,-14.1,1,4,USD,JPY,True
+USDMXNm,Standard\Forex\USDMXNm,US Dollar vs Mexican Peso,5,100000.0,0.01,0.01,0,-233.7,0.0,1,4,USD,MXN,False
+USDNOKm,Standard\Forex\USDNOKm,US Dollar vs Norwegian Krona,5,100000.0,0.01,0.01,0,-24.9,-0.5,1,4,USD,NOK,False
+USDPLNm,Standard\Forex\USDPLNm,US Dollar vs Zloty,5,100000.0,0.01,0.01,0,-2.2,-8.1,1,4,USD,PLN,False
+USDSEKm,Standard\Forex\USDSEKm,US Dollar vs Swedish Krona,5,100000.0,0.01,0.01,0,0.0,-67.1,1,4,USD,SEK,False
+USDSGDm,Standard\Forex\USDSGDm,US Dollar vs Singapore Dollar,5,100000.0,0.01,0.01,0,0.0,-9.9,1,4,USD,SGD,False
+USDTHBm,Standard\Forex\USDTHBm,US Dollar vs Thai Baht,4,100000.0,0.01,0.01,0,-19.7,-19.5,1,4,USD,THB,False
+USDTRYm,Standard\Forex\USDTRYm,US Dollar vs New Turkish Lira,5,100000.0,0.01,0.01,0,-664.0,-109.17,1,3,USD,TRY,False
+USDZARm,Standard\Forex\USDZARm,US Dollar vs South African Rand,5,100000.0,0.01,0.01,0,-215.0,0.0,1,4,USD,ZAR,False
+XAGAUDm,Standard\Forex\XAGAUDm,Silver vs Australian Dollar,3,5000.0,0.01,0.01,0,-9.6,0.0,1,4,XAG,AUD,False
+XAGEURm,Standard\Forex\XAGEURm,Silver vs Euro,3,5000.0,0.01,0.01,0,-3.4,0.0,1,4,XAG,EUR,False
+XAGGBPm,Standard\Forex\XAGGBPm,Silver vs Great Britain Pound,3,5000.0,0.01,0.01,0,-4.1,0.0,1,4,XAG,GBP,False
+XAGJPYm,Standard\Forex\XAGJPYm,Silver vs Japanese Yen,2,5000.0,0.01,0.01,0,-215.2,-207.8,1,0,XAG,JPY,False
+XAGUSDm,Standard\Forex\XAGUSDm,Silver vs US Dollar,3,5000.0,0.01,0.01,0,-5.4,0.0,1,4,XAG,USD,False
+XAUAUDm,Standard\Forex\XAUAUDm,Gold vs Australian Dollar,3,100.0,0.01,0.01,0,-911.4,0.0,1,4,XAU,AUD,False
+XAUEURm,Standard\Forex\XAUEURm,Gold vs Euro,3,100.0,0.01,0.01,0,-286.1,0.0,1,4,XAU,EUR,False
+XAUGBPm,Standard\Forex\XAUGBPm,Gold vs Great Britain Pound,3,100.0,0.01,0.01,0,-355.9,0.0,1,4,XAU,GBP,False
+XAUUSDm,Standard\Forex\XAUUSDm,Gold vs US Dollar,3,100.0,0.01,0.01,240,-452.0,0.0,1,4,XAU,USD,True
+XPDUSDm,Standard\Forex\XPDUSDm,Palladium,2,100.0,0.01,0.01,0,-11.5,0.0,1,4,XPD,USD,False
+XPTUSDm,Standard\Forex\XPTUSDm,Platinum,2,100.0,0.01,0.01,0,0.0,-7.5,1,4,XPT,USD,False
+ZARJPYm,Standard\Forex\ZARJPYm,South African Rand vs Japanese Yen,3,100000.0,0.01,0.01,0,0.0,-19.6,1,4,ZAR,JPY,False
+XALUSDm,Standard\Forex\XALUSDm,Aluminum vs US Dollar,2,1.0,0.01,0.01,0,-389.8,-49.7,1,4,XAL,USD,False
+XCUUSDm,Standard\Forex\XCUUSDm,Copper vs US Dollar,2,1.0,0.01,0.01,0,-74.3,0.0,1,4,XCU,USD,False
+XNIUSDm,Standard\Forex\XNIUSDm,Nickel vs US Dollar,2,1.0,0.01,0.01,0,-420.9,-271.3,1,4,XNI,USD,False
+XPBUSDm,Standard\Forex\XPBUSDm,Lead vs US Dollar,2,1.0,0.01,0.01,0,-80.2,-32.4,1,4,XPB,USD,False
+XZNUSDm,Standard\Forex\XZNUSDm,Zinc vs US Dollar,2,1.0,0.01,0.01,0,-269.7,-61.8,1,4,XZN,USD,False
+XAUUSD247m,Standard\Forex\XAUUSD247m,Gold vs US Dollar 24/7,3,100.0,0.01,0.01,0,-452.0,0.0,1,4,USD,USD,False
+USDAEDm,Standard\Forex_Indicator\USDAEDm,US Dollar vs United Arab Emirates Dirham,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,AED,False
+USDAMDm,Standard\Forex_Indicator\USDAMDm,US Dollar vs Armenian Dram,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,AMD,False
+USDARSm,Standard\Forex_Indicator\USDARSm,US Dollar vs Argentine Peso,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,ARS,False
+USDAZNm,Standard\Forex_Indicator\USDAZNm,US Dollar vs Azerbaijani Manat,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,AZN,False
+USDBDTm,Standard\Forex_Indicator\USDBDTm,US Dollar vs Bangladeshi taka,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,BDT,False
+USDBGNm,Standard\Forex_Indicator\USDBGNm,US Dollar vs Bulgarian Lev,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,BGN,False
+USDBHDm,Standard\Forex_Indicator\USDBHDm,US Dollar vs Bahraini Dinar,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,BHD,False
+USDBNDm,Standard\Forex_Indicator\USDBNDm,US Dollar vs Brunei Dollar,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,BND,False
+USDBRLm,Standard\Forex_Indicator\USDBRLm,US Dollar vs Brazilian Real,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,BRL,False
+USDCLPm,Standard\Forex_Indicator\USDCLPm,US Dollar vs Chilean Peso,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,CLP,False
+USDCNYm,Standard\Forex_Indicator\USDCNYm,US Dollar vs Yuan Renminbi,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,CNY,False
+USDCOPm,Standard\Forex_Indicator\USDCOPm,US Dollar vs Colombian Peso,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,COP,False
+USDDZDm,Standard\Forex_Indicator\USDDZDm,US Dollar vs Algerian Dinar,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,DZD,False
+USDEGPm,Standard\Forex_Indicator\USDEGPm,US Dollar vs Egyptian Pound,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,EGP,False
+USDGELm,Standard\Forex_Indicator\USDGELm,US Dollar vs Georgian Lari,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,GEL,False
+USDGHSm,Standard\Forex_Indicator\USDGHSm,US Dollar vs Ghanaian Cedi,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,GHS,False
+USDIDRm,Standard\Forex_Indicator\USDIDRm,US Dollar vs Rupiah,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,IDR,False
+USDINRm,Standard\Forex_Indicator\USDINRm,US Dollar vs Indian Rupee,3,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,INR,False
+USDISKm,Standard\Forex_Indicator\USDISKm,US Dollar vs Iceland Krona,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,ISK,False
+USDJODm,Standard\Forex_Indicator\USDJODm,US Dollar vs Jordanian Dinar,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,JOD,False
+USDKESm,Standard\Forex_Indicator\USDKESm,US Dollar vs Kenyan Shilling,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,KES,False
+USDKGSm,Standard\Forex_Indicator\USDKGSm,US Dollar vs Brunei Dollar,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,KGS,False
+USDKRWm,Standard\Forex_Indicator\USDKRWm,US Dollar vs South Korea Won,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,KRW,False
+USDKWDm,Standard\Forex_Indicator\USDKWDm,US Dollar vs Kuwaiti Dinar,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,KWD,False
+USDKZTm,Standard\Forex_Indicator\USDKZTm,US Dollar vs Kazakhstan Tenge,2,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,KZT,False
+USDLBPm,Standard\Forex_Indicator\USDLBPm,US Dollar vs Lebanese Pound,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,LBP,False
+USDLKRm,Standard\Forex_Indicator\USDLKRm,US Dollar vs Sri Lankan Rupee,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,LKR,False
+USDMADm,Standard\Forex_Indicator\USDMADm,US Dollar vs Moroccan Dirham,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,MAD,False
+USDMYRm,Standard\Forex_Indicator\USDMYRm,US Dollar vs Malaysian Ringgit,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,MYR,False
+USDNGNm,Standard\Forex_Indicator\USDNGNm,US Dollar vs Nigerian naira,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,NGN,False
+USDNPRm,Standard\Forex_Indicator\USDNPRm,US Dollar vs Nepalese Rupee,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,NPR,False
+USDOMRm,Standard\Forex_Indicator\USDOMRm,US Dollar vs Omani Rial,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,OMR,False
+USDPHPm,Standard\Forex_Indicator\USDPHPm,US Dollar vs Philippine Peso,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,PHP,False
+USDPKRm,Standard\Forex_Indicator\USDPKRm,US Dollar vs Pakistan Rupee,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,PKR,False
+USDQARm,Standard\Forex_Indicator\USDQARm,US Dollar vs Qatari Riyal,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,QAR,False
+USDRONm,Standard\Forex_Indicator\USDRONm,US Dollar vs Romanian Leu New,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,RON,False
+USDRURm,Standard\Forex_Indicator\USDRURm,US Dollar vs Russian Ruble,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,RUR,False
+USDSARm,Standard\Forex_Indicator\USDSARm,US Dollar vs Saudi Riyal,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,SAR,False
+USDSYPm,Standard\Forex_Indicator\USDSYPm,US Dollar vs Syrian Pound,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,SYP,False
+USDTJSm,Standard\Forex_Indicator\USDTJSm,US Dollar vs Tajikistan Somoni,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,TJS,False
+USDTMTm,Standard\Forex_Indicator\USDTMTm,US Dollar vs Turkmenistan Manat,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,TMT,False
+USDTNDm,Standard\Forex_Indicator\USDTNDm,US Dollar vs Tunisian Dinar,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,TND,False
+USDTWDm,Standard\Forex_Indicator\USDTWDm,US Dollar vs New Taiwan Dollar,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,TWD,False
+USDUAHm,Standard\Forex_Indicator\USDUAHm,US Dollar vs Hryvnia,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,UAH,False
+USDUGXm,Standard\Forex_Indicator\USDUGXm,US Dollar vs Uganda Shilling,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,UGX,False
+USDUZSm,Standard\Forex_Indicator\USDUZSm,US Dollar vs Uzbekistan Som,0,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,UZS,False
+USDVNDm,Standard\Forex_Indicator\USDVNDm,US Dollar vs Vietnamese dong,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,VND,False
+USDVUVm,Standard\Forex_Indicator\USDVUVm,US Dollar vs Vatu,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,VUV,False
+USDXOFm,Standard\Forex_Indicator\USDXOFm,US Dollar vs West African CFA,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,XOF,False
+USDHRKm,Standard\Forex_Indicator\USDHRKm,US Dollar vs Croatian Kuna,5,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,HRK,False
+USDHUFm,Standard\Forex_Indicator\USDHUFm,US Dollar vs Forint,3,100000.0,1e-08,1e-08,0,-145.0,0.0,0,0,USD,HUF,False
+USDRUBm,Standard\Forex_Indicator\USDRUBm,US Dollar vs Russian Ruble,4,100000.0,1e-08,1e-08,0,-201.45,-44.52,0,0,USD,RUB,False
+MBTUSDm,Standard\Forex_Indicator\MBTUSDm,Micro Bitcoin vs US Dollar,8,1.0,0.01,0.01,0,0.0,0.0,0,0,MBT,USD,False
+USDIQDm,Standard\Forex_Indicator\USDIQDm,US Dollar vs Iraqi Dinars,2,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,IQD,False
+BWPUSDm,Standard\Forex_Indicator\BWPUSDm,Botswana Pula vs US Dollar,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,BWP,USD,False
+USDAOAm,Standard\Forex_Indicator\USDAOAm,US Dollar vs Angolan Kwanza,3,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,AOA,False
+USDHNLm,Standard\Forex_Indicator\USDHNLm,US Dollar vs Honduran Lempira,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,HNL,False
+USDGTQm,Standard\Forex_Indicator\USDGTQm,US Dollar vs Guatemalan Quetzal,4,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,GTQ,False
+TETUSDm,Standard\Forex_Indicator\TETUSDm,US Dollar Tether vs US Dollar,6,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,TET,USD,False
+USDBOBm,Standard\Forex_Indicator\USDBOBm,US Dollar vs Bolivian Boliviano,3,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,BOB,False
+USDMZNm,Standard\Forex_Indicator\USDMZNm,US Dollar vs Mozambican Metical,3,100000.0,1e-08,1e-08,0,0.0,0.0,0,0,USD,MZN,False
+US30_x10m,Standard\Idx_Enlarge\US30_x10m,US Wall Street 30 Index,1,10.0,0.01,0.01,0,-101.9,0.0,1,4,USD,USD,False
+US500_x100m,Standard\Idx_Enlarge\US500_x100m,US SPX 500 Index,2,100.0,0.01,0.01,0,-154.3,0.0,1,4,USD,USD,False
+USTEC_x100m,Standard\Idx_Enlarge\USTEC_x100m,US Tech 100 Index,2,100.0,0.01,0.01,0,-599.3,0.0,1,4,USD,USD,False
+AUS200m,Standard\Indices\AUS200m,Australia S&P ASX 200 Index,2,1.0,0.06,0.01,0,-182.1,0.0,1,4,AUD,AUD,False
+DE30m,Standard\Indices\DE30m,Germany 30 Index,1,1.0,0.07,0.01,0,-43.0,0.0,1,4,EUR,EUR,False
+FR40m,Standard\Indices\FR40m,France 40 Index,2,1.0,0.05,0.01,0,-102.2,0.0,1,4,EUR,EUR,False
+HK50m,Standard\Indices\HK50m,Hong Kong 50 Index,1,1.0,0.07,0.01,0,0.0,-24.1,1,4,HKD,HKD,False
+JP225m,Standard\Indices\JP225m,Japan 225 Index,1,1.0,3.0,0.01,0,0.0,0.0,1,4,JPY,JPY,False
+STOXX50m,Standard\Indices\STOXX50m,EU Stocks 50 Index,2,1.0,0.03,0.01,0,-89.3,0.0,1,4,EUR,EUR,False
+UK100m,Standard\Indices\UK100m,UK 100 Index,2,1.0,0.05,0.01,0,-170.1,0.0,1,4,GBP,GBP,False
+US30m,Standard\Indices\US30m,US Wall Street 30 Index,1,1.0,0.05,0.01,0,-101.9,0.0,1,4,USD,USD,False
+US500m,Standard\Indices\US500m,US SPX 500 Index,2,1.0,0.14,0.01,0,-154.3,0.0,1,4,USD,USD,False
+USTECm,Standard\Indices\USTECm,US Tech 100 Index,2,1.0,0.05,0.01,0,-599.3,0.0,1,4,USD,USD,False
+IN50m,Standard\Indices\IN50m,India 50 Index,2,1.0,0.01,0.01,0,0.0,0.0,1,0,USD,USD,False
+AAPLm,Standard\Stocks\AAPLm,Apple Inc.,2,100.0,0.01,0.01,0,-6.4,-5.3,1,4,USD,USD,False
+ABBVm,Standard\Stocks\ABBVm,AbbVie Inc.,2,100.0,0.01,0.01,0,-5.2,-12.1,1,4,USD,USD,False
+ABTm,Standard\Stocks\ABTm,Abbott Laboratories,2,100.0,0.01,0.01,0,-1.9,-4.2,1,4,USD,USD,False
+ADBEm,Standard\Stocks\ADBEm,Adobe Inc.,2,100.0,0.01,0.01,0,-4.1,-3.4,1,4,USD,USD,False
+ADPm,Standard\Stocks\ADPm,"Automatic Data Processing, Inc.",2,100.0,0.01,0.01,0,-5.5,-11.4,1,4,USD,USD,False
+AMDm,Standard\Stocks\AMDm,"Advanced Micro Devices, Inc.",2,100.0,0.01,0.01,0,-9.0,-7.4,1,4,USD,USD,False
+AMGNm,Standard\Stocks\AMGNm,Amgen Inc.,2,100.0,0.01,0.01,0,-8.0,-6.6,1,4,USD,USD,False
+AMTm,Standard\Stocks\AMTm,American Tower Corporation (REIT),2,100.0,0.01,0.01,0,-3.3,-24.9,1,4,USD,USD,False
+AMZNm,Standard\Stocks\AMZNm,"Amazon.com, Inc.",2,100.0,0.01,0.01,0,-4.8,-4.0,1,4,USD,USD,False
+ATVIm,Standard\Stocks\ATVIm,"Activision Blizzard, Inc",2,100.0,0.01,0.01,0,0.0,0.0,1,0,USD,USD,False
+AVGOm,Standard\Stocks\AVGOm,Broadcom Inc.,2,100.0,0.01,0.01,0,-6.4,-16.5,1,4,USD,USD,False
+BAm,Standard\Stocks\BAm,Boeing Company (The),2,100.0,0.01,0.01,0,-3.0,-2.4,1,4,USD,USD,False
+BABAm,Standard\Stocks\BABAm,Alibaba Group Holding Limited,2,100.0,0.01,0.01,0,-1.6,-1.3,1,4,USD,USD,False
+BACm,Standard\Stocks\BACm,Bank of America Corporation,2,100.0,0.01,0.01,0,-0.9,-7.1,1,4,USD,USD,False
+BIIBm,Standard\Stocks\BIIBm,Biogen Inc.,2,100.0,0.01,0.01,0,-4.5,-3.7,1,4,USD,USD,False
+BMYm,Standard\Stocks\BMYm,Bristol-Myers Squibb Company,2,100.0,0.01,0.01,0,-1.1,-1.6,1,4,USD,USD,False
+Cm,Standard\Stocks\Cm,Citigroup Inc.,2,100.0,0.01,0.01,0,-2.1,-3.7,1,4,USD,USD,False
+CHTRm,Standard\Stocks\CHTRm,"Charter Communications, Inc.",2,100.0,0.01,0.01,0,-2.5,-2.0,1,4,USD,USD,False
+CMCSAm,Standard\Stocks\CMCSAm,Comcast Corporation,2,100.0,0.01,0.01,0,-0.5,-5.5,1,4,USD,USD,False
+CMEm,Standard\Stocks\CMEm,CME Group Inc.,2,100.0,0.01,0.01,0,-5.7,-6.2,1,4,USD,USD,False
+COSTm,Standard\Stocks\COSTm,Costco Wholesale Corporation,2,100.0,0.01,0.01,0,-19.7,-16.2,1,4,USD,USD,False
+CSCOm,Standard\Stocks\CSCOm,"Cisco Systems, Inc.",2,100.0,0.01,0.01,0,-1.8,-19.8,1,4,USD,USD,False
+CSXm,Standard\Stocks\CSXm,CSX Corporation,2,100.0,0.01,0.01,0,-0.9,-48.3,1,4,USD,USD,False
+CVSm,Standard\Stocks\CVSm,CVS Health Corporation,2,100.0,0.01,0.01,0,-1.5,-2.1,1,4,USD,USD,False
+EAm,Standard\Stocks\EAm,Electronic Arts Inc.,2,100.0,0.01,0.01,0,-3.1,-2.4,1,0,USD,USD,False
+EBAYm,Standard\Stocks\EBAYm,eBay Inc.,2,100.0,0.01,0.01,0,-2.2,-8.0,1,4,USD,USD,False
+EQIXm,Standard\Stocks\EQIXm,"Equinix, Inc.",2,100.0,0.01,0.01,0,-18.8,-15.5,1,4,USD,USD,False
+Fm,Standard\Stocks\Fm,Ford Motor Company,2,100.0,0.01,0.01,0,-0.2,-2.9,1,4,USD,USD,False
+FBm,Standard\Stocks\FBm,"Facebook, Inc.",2,100.0,0.01,0.01,0,-11.2,-9.2,1,3,USD,USD,False
+GILDm,Standard\Stocks\GILDm,"Gilead Sciences, Inc.",2,100.0,0.01,0.01,0,-3.1,-38.8,1,4,USD,USD,False
+GOOGLm,Standard\Stocks\GOOGLm,Alphabet Inc.,2,100.0,0.01,0.01,0,-5.2,-4.3,1,4,USD,USD,False
+HDm,Standard\Stocks\HDm,"Home Depot, Inc. (The)",2,100.0,0.01,0.01,0,-6.2,-5.1,1,4,USD,USD,False
+IBMm,Standard\Stocks\IBMm,International Business Machines Corporation,2,100.0,0.01,0.01,0,-4.1,-4.5,1,4,USD,USD,False
+INTCm,Standard\Stocks\INTCm,Intel Corporation,2,100.0,0.01,0.01,0,-1.0,-21.6,1,4,USD,USD,False
+INTUm,Standard\Stocks\INTUm,Intuit Inc.,2,100.0,0.01,0.01,0,-5.7,-20.2,1,4,USD,USD,False
+ISRGm,Standard\Stocks\ISRGm,"Intuitive Surgical, Inc.",2,100.0,0.01,0.01,0,-7.6,-6.2,1,4,USD,USD,False
+JNJm,Standard\Stocks\JNJm,Johnson & Johnson,2,100.0,0.01,0.01,0,-4.9,-4.9,1,4,USD,USD,False
+JPMm,Standard\Stocks\JPMm,J P Morgan Chase & Co,2,100.0,0.01,0.01,0,-5.9,-4.8,1,4,USD,USD,False
+KOm,Standard\Stocks\KOm,Coca-Cola Company (The),2,100.0,0.01,0.01,0,-1.8,-7.7,1,4,USD,USD,False
+LINm,Standard\Stocks\LINm,Linde plc,2,100.0,0.01,0.01,0,-9.4,-9.7,1,4,USD,USD,False
+LLYm,Standard\Stocks\LLYm,Eli Lilly and Company,2,100.0,0.01,0.01,0,-24.9,-20.5,1,4,USD,USD,False
+LMTm,Standard\Stocks\LMTm,Lockheed Martin Corporation,2,100.0,0.01,0.01,0,-10.4,-12.3,1,4,USD,USD,False
+MAm,Standard\Stocks\MAm,Mastercard Incorporated,2,100.0,0.01,0.01,0,-11.6,-12.9,1,4,USD,USD,False
+MCDm,Standard\Stocks\MCDm,McDonalds Corporation,2,100.0,0.01,0.01,0,-4.9,-19.0,1,4,USD,USD,False
+MDLZm,Standard\Stocks\MDLZm,"Mondelez International, Inc.",2,100.0,0.01,0.01,0,-1.2,-7.1,1,4,USD,USD,False
+MMMm,Standard\Stocks\MMMm,3M Company,2,100.0,0.01,0.01,0,-3.3,-20.6,1,4,USD,USD,False
+MOm,Standard\Stocks\MOm,"Altria Group, Inc.",2,100.0,0.01,0.01,0,-1.4,-3.4,1,4,USD,USD,False
+MRKm,Standard\Stocks\MRKm,"Merck & Company, Inc.",2,100.0,0.01,0.01,0,-2.5,-21.5,1,4,USD,USD,False
+MSm,Standard\Stocks\MSm,Morgan Stanley,2,100.0,0.01,0.01,0,-3.2,-9.5,1,4,USD,USD,False
+MSFTm,Standard\Stocks\MSFTm,Microsoft Corporation,2,100.0,0.01,0.01,0,-9.3,-7.7,1,4,USD,USD,False
+NFLXm,Standard\Stocks\NFLXm,"Netflix, Inc.",2,100.0,0.01,0.01,0,-1.1,-0.9,1,4,USD,USD,False
+NKEm,Standard\Stocks\NKEm,"Nike, Inc.",2,100.0,0.01,0.01,0,-0.6,-10.1,1,4,USD,USD,False
+NVDAm,Standard\Stocks\NVDAm,NVIDIA Corporation,2,100.0,0.01,0.01,0,-2.7,-3.1,1,4,USD,USD,False
+ORCLm,Standard\Stocks\ORCLm,Oracle Corporation,2,100.0,0.01,0.01,0,-2.1,-7.4,1,4,USD,USD,False
+PEPm,Standard\Stocks\PEPm,"PepsiCo, Inc.",2,100.0,0.01,0.01,0,-2.5,-2.1,1,4,USD,USD,False
+PFEm,Standard\Stocks\PFEm,"Pfizer, Inc.",2,100.0,0.01,0.01,0,-0.5,-2.7,1,4,USD,USD,False
+PGm,Standard\Stocks\PGm,Procter & Gamble Company (The),2,100.0,0.01,0.01,0,-3.1,-12.3,1,4,USD,USD,False
+PMm,Standard\Stocks\PMm,Philip Morris International Inc,2,100.0,0.01,0.01,0,-3.4,-3.9,1,4,USD,USD,False
+PYPLm,Standard\Stocks\PYPLm,"PayPal Holdings, Inc.",2,100.0,0.01,0.01,0,-1.0,-0.9,1,4,USD,USD,False
+REGNm,Standard\Stocks\REGNm,"Regeneron Pharmaceuticals, Inc.",2,100.0,0.01,0.01,0,-17.2,-14.2,1,4,USD,USD,False
+SBUXm,Standard\Stocks\SBUXm,Starbucks Corporation,2,100.0,0.01,0.01,0,-2.0,-11.4,1,4,USD,USD,False
+Tm,Standard\Stocks\Tm,AT&T Inc.,2,100.0,0.01,0.01,0,-0.4,-13.1,1,4,USD,USD,False
+TMOm,Standard\Stocks\TMOm,Thermo Fisher Scientific Inc,2,100.0,0.01,0.01,0,-12.8,-10.5,1,4,USD,USD,False
+TMUSm,Standard\Stocks\TMUSm,"T-Mobile US, Inc.",2,100.0,0.01,0.01,0,-3.0,-2.9,1,4,USD,USD,False
+TSLAm,Standard\Stocks\TSLAm,Tesla Inc.,2,100.0,0.01,0.01,0,-6.9,-5.7,1,4,USD,USD,False
+UNHm,Standard\Stocks\UNHm,UnitedHealth Group Incorporated,2,100.0,0.01,0.01,0,-6.1,-5.0,1,4,USD,USD,False
+UPSm,Standard\Stocks\UPSm,"United Parcel Service, Inc.",2,100.0,0.01,0.01,0,-2.0,-24.3,1,4,USD,USD,False
+Vm,Standard\Stocks\Vm,Visa Inc.,2,100.0,0.01,0.01,0,-7.4,-20.9,1,4,USD,USD,False
+VRTXm,Standard\Stocks\VRTXm,Vertex Pharmaceuticals Incorporated,2,100.0,0.01,0.01,0,-9.6,-7.9,1,4,USD,USD,False
+VZm,Standard\Stocks\VZm,Verizon Communications Inc.,2,100.0,0.01,0.01,0,-0.8,-4.7,1,4,USD,USD,False
+WFCm,Standard\Stocks\WFCm,Wells Fargo & Company,2,100.0,0.01,0.01,0,-1.5,-4.5,1,4,USD,USD,False
+WMTm,Standard\Stocks\WMTm,Walmart Inc.,2,100.0,0.01,0.01,0,-2.3,-4.1,1,4,USD,USD,False
+XOMm,Standard\Stocks\XOMm,Exxon Mobil Corporation,2,100.0,0.01,0.01,0,-2.9,-2.6,1,4,USD,USD,False
+AMCm,Standard\Stocks\AMCm,"AMC Entertainment Holdings, Inc",2,100.0,0.01,0.01,0,-0.07,0.0,1,0,USD,USD,False
+BBm,Standard\Stocks\BBm,BlackBerry Ltd,2,100.0,0.01,0.01,0,-0.2,-0.1,1,0,USD,USD,False
+BBBYm,Standard\Stocks\BBBYm,Bed Bath & Beyond Inc.,2,100.0,0.01,0.01,0,0.0,0.0,1,0,USD,USD,False
+BEKEm,Standard\Stocks\BEKEm,KE Holdings Inc,2,100.0,0.01,0.01,0,-0.3,-51.9,1,4,USD,USD,False
+BIDUm,Standard\Stocks\BIDUm,"Baidu, Inc.",2,100.0,0.01,0.01,0,-1.2,-1.0,1,4,USD,USD,False
+BILIm,Standard\Stocks\BILIm,Bilibili Inc,2,100.0,0.01,0.01,0,-0.2,-0.2,1,4,USD,USD,False
+BRQSm,Standard\Stocks\BRQSm,Borqs Technologies Inc,2,100.0,0.01,0.01,0,0.0,0.0,1,0,USD,USD,False
+BYNDm,Standard\Stocks\BYNDm,Beyond Meat Inc.,2,100.0,0.01,0.01,0,-0.11,0.0,1,0,USD,USD,False
+CANm,Standard\Stocks\CANm,Canaan Inc,2,100.0,0.01,0.01,0,-0.02,0.0,1,0,USD,USD,False
+EDUm,Standard\Stocks\EDUm,New Oriental Education & Technology Group Inc.,2,100.0,0.01,0.01,0,-1.0,-0.8,1,4,USD,USD,False
+FTNTm,Standard\Stocks\FTNTm,"Fortinet, Inc.",2,100.0,0.01,0.01,0,-2.5,-2.0,1,4,USD,USD,False
+FUTUm,Standard\Stocks\FUTUm,Futu Holdings Ltd,2,100.0,0.01,0.01,0,-1.6,-1.3,1,4,USD,USD,False
+IQm,Standard\Stocks\IQm,IQIYI Inc,2,100.0,0.01,0.01,0,0.0,0.0,1,0,USD,USD,False
+JDm,Standard\Stocks\JDm,"JD.com, Inc.",2,100.0,0.01,0.01,0,-0.5,-1.6,1,4,USD,USD,False
+LIm,Standard\Stocks\LIm,Li Auto Inc.,2,100.0,0.01,0.01,0,-0.2,-0.2,1,4,USD,USD,False
+NIOm,Standard\Stocks\NIOm,NIO Limited,2,100.0,0.01,0.01,0,0.0,0.0,1,4,USD,USD,False
+NTESm,Standard\Stocks\NTESm,"NetEase, Inc.",2,100.0,0.01,0.01,0,-2.0,-4.4,1,4,USD,USD,False
+PDDm,Standard\Stocks\PDDm,Pinduoduo Inc.,2,100.0,0.01,0.01,0,-1.6,-1.3,1,4,USD,USD,False
+RLXm,Standard\Stocks\RLXm,RLX Technology Inc,2,100.0,0.01,0.01,0,0.0,0.0,1,0,USD,USD,False
+TALm,Standard\Stocks\TALm,TAL Education Group,2,100.0,0.01,0.01,0,-0.2,-4.1,1,4,USD,USD,False
+TIGRm,Standard\Stocks\TIGRm,Up Fintech Holding Ltd,2,100.0,0.01,0.01,0,-0.06,0.0,1,0,USD,USD,False
+TMEm,Standard\Stocks\TMEm,Tencent Music Entertainment Group,2,100.0,0.01,0.01,0,-0.2,-0.1,1,4,USD,USD,False
+TSMm,Standard\Stocks\TSMm,Taiwan Semiconductor Manufacturing Company Limited,2,100.0,0.01,0.01,0,-6.5,-5.4,1,4,USD,USD,False
+VIPSm,Standard\Stocks\VIPSm,Vipshop Holdings Ltd,2,100.0,0.01,0.01,0,-0.2,-0.2,1,4,USD,USD,False
+XPEVm,Standard\Stocks\XPEVm,XPeng Inc. ,2,100.0,0.01,0.01,0,-0.2,-0.1,1,4,USD,USD,False
+YUMCm,Standard\Stocks\YUMCm,"Yum China Holdings, Inc",2,100.0,0.01,0.01,0,-0.9,-10.2,1,4,USD,USD,False
+ZTOm,Standard\Stocks\ZTOm,ZTO Express (Cayman) Inc.,2,100.0,0.01,0.01,0,-0.4,-1.0,1,4,USD,USD,False
+METAm,Standard\Stocks\METAm,"Meta Platforms, Inc.",2,100.0,0.01,0.01,0,-11.2,-9.2,1,4,USD,USD,False
+SPCXm,Standard\Stocks\SPCXm,Space Exploration Technologies Corp. (SpaceX) Inc.,2,100.0,0.01,0.01,0,-2.5,-2.1,1,4,USD,USD,False
+ANTm,Standard\Stocks\ANTm,Anthropic PBC,2,100.0,0.01,0.01,0,-1.6,-1.4,1,4,USD,USD,False
