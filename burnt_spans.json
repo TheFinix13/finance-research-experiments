@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "written": "2026-11-20",
+ "author": "Claude Code (trading-ops)",
+ "purpose": "The ONE place that says which instruments have burnt spans. scripts/data_trust.py and scripts/make_proposed_seals.py both read it; scripts/check_manifest_seals.py asserts that data_trust.json and proposed_seals.json agree with it. Edit here, then regenerate.",
+ "meaning": "burnt_from: bars at or after this date were seen by a selection or validation process, so they are validation-only and never a final test. Applies to every timeframe and every feed of the symbol.",
+ "entries": [
+  {"symbol": "EURUSD", "burnt_from": "2025-01-01", "level": "opened", "evidence": "v1 sealed look E005 (2025-12 onward, 16 trades); E029 consumed 2025-01..2026-05 (M001 DATA_LEDGER); E005 dev window to 2025-12-01; M001 AF and AJ-2 validation 2024-01..2026-07; D139 full-window audit"},
+  {"symbol": "GBPUSD", "burnt_from": "2025-01-01", "level": "used-as-dev", "evidence": "E005 cross-pair frozen test ran on H4 2015-01-01 to 2025-12-01 (agent scripts/run_cross_pair_frozen.py lines 47-48 and 88, DEV_END 2025-12-01); M001 AF/AJ-2 validation 2024-01..2026-07 and the D139 audit saw 2019..2026-07"},
+  {"symbol": "USDCAD", "burnt_from": "2025-01-01", "level": "used-as-dev", "evidence": "E005 cross-pair frozen test to 2025-12-01 (same lines); M001 D139 audit saw 2019..2026-07 on all three majors"},
+  {"symbol": "AUDUSD", "burnt_from": "2025-01-01", "level": "used-as-dev", "evidence": "E005 cross-pair frozen test to 2025-12-01 ('excluded'); Phase AC fingerprinted H4 2015..2025 (M001 DATA_LEDGER)"},
+  {"symbol": "NZDUSD", "burnt_from": "2025-01-01", "level": "used-as-dev", "evidence": "E005 cross-pair frozen test to 2025-12-01 ('excluded'); Phase AC fingerprinted H4 2015..2025"},
+  {"symbol": "USDCHF", "burnt_from": "2025-01-01", "level": "fingerprinted", "evidence": "Phase AC pitch-assignment fingerprinted H4 2015..2025 under pre-D138 look-ahead semantics (results void, a selection process saw the data); Phase AL design 2015..2022"},
+  {"symbol": "USDJPY", "burnt_from": "2023-01-01", "level": "opened", "evidence": "Barou v1.4 one-shot sealed open consumed H4 2023-01..2026-05 (M001 DATA_LEDGER); Phase AC fingerprinted 2015..2025"},
+  {"symbol": "XAGUSD", "burnt_from": "2023-01-01", "level": "opened", "evidence": "Phase AN-3 one-shot sealed open consumed H4 2023-01..2026-05 (M001 DATA_LEDGER)"}
+ ],
+ "checked_and_not_burnt": [
+  {"symbol": "E010 reserved span", "note": "EURUSD 2025-01-01..2026-06-09 reserved by the E010 pre-registration, never consumed (no results exist); already covered by the EURUSD entry"},
+  {"symbol": "XAUUSD, USOIL, USTEC, other Tier-2 fields", "note": "M001 DATA_LEDGER: design region 2015..2022 consumed by Phase AM, 2023+ seals intact; XAUUSD, USOIL and USTEC are therefore not burnt past the new 2025-01-01 seal (their 2015-2022 data is design data)"}
+ ]
+}

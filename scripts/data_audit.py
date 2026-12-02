@@ -35,6 +35,7 @@ STORES = [
     ("MPTAP_cache", GH / "multi-pair-trading-agent-product" / "data" / "parquet"),
     ("FETCHED_2026-11-20", REPO / "data" / "fetched_2026-11-20" / "parquet"),
     ("MT5SQUAD_2026-12-02", REPO / "data" / "mt5_squad_2026-12-02" / "parquet"),
+    ("MT5SQUAD2_2026-12-02", REPO / "data" / "mt5_squad2_2026-12-02" / "parquet"),
     ("MERGED_2026-12-02", REPO / "data" / "merged_2026-12-02" / "parquet"),
 ]
 TF_SEC = {"M1": 60, "M5": 300, "M15": 900, "H1": 3600, "H4": 14400, "D1": 86400}

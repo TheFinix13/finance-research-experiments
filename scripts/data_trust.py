@@ -22,11 +22,13 @@ tri = json.loads((OUT / "btc_triangle.json").read_text()) if (OUT / "btc_triangl
 xs_path = OUT / "cross_source.json"
 xs = json.loads(xs_path.read_text()) if xs_path.exists() else {}
 ROLL_MIN = {"open": 0.995, "high": 0.99, "low": 0.99, "close": 0.985}   # H4/H1 -> D1 match rate floors (1e-5 relative)
-ENERGY = {"USOIL", "UKOIL", "NATGAS"}
+ENERGY = {"USOIL", "UKOIL", "NATGAS", "XNGUSD"}
 UNI_STOCKS = [r["base"] for r in __import__("csv").DictReader(open(REPO / "universe/exness_universe_2026-11-20.csv")) if r["group"] == "Stocks"]
 BURNT = {e["symbol"]: e for e in json.loads((REPO / "burnt_spans.json").read_text())["entries"]}   # single source of burnt spans
 _sq_scan = REPO / "data" / "mt5_squad_2026-12-02" / "filler_scan.json"
 SQUAD_FILLER = json.loads(_sq_scan.read_text()) if _sq_scan.exists() else {}   # scripts/ingest_mt5_squad.py writes it
+_sq2_scan = REPO / "data" / "mt5_squad2_2026-12-02" / "filler_scan.json"
+SQUAD2_FILLER = json.loads(_sq2_scan.read_text()) if _sq2_scan.exists() else {}  # second export of 2 Dec (crypto, indices, energies)
 INDEX = {"US30", "US500", "USTEC", "DE40", "UK100", "JP225"}
 
 roll_bad = {}
@@ -109,6 +111,16 @@ for r in audit:
                          "(the broker fills the start of an intraday series with D1 bars): load from there")
         why_c.append("own demo-terminal export of 2026-12-02 (read-only copy_rates_range, squad terminal); "
                      "not yet cross-checked against a second source on these spans")
+    if store == "MT5SQUAD2_2026-12-02":
+        fs = SQUAD2_FILLER.get(f"{sym}_{tf}") or {}
+        if fs.get("true_intraday_from"):
+            drop["usable_from"] = fs["true_intraday_from"]
+            why_c.append(f"{fs['rows_before_true_intraday']} daily padding bars at 00:00 before {fs['true_intraday_from']} "
+                         "(the broker fills the start of an intraday series with D1 bars): load from there")
+        why_c.append("own demo-terminal export of 2026-12-02 evening (read-only copy_rates_range, squad terminal; crypto, "
+                     "indices, energies; carries the MT5 spread column in points at the bar open); SHORT broker history — "
+                     "crypto from 2026-10-18 (46 days), indices/energies from 2023-06-26 — fit for cost measurement, "
+                     "NOT for a multi-year design span; not cross-checked against a second source")
     if r.get("pre_seal_rows", 0) == 0 and store != "MPTA_root":
         why_c.append("no bars before 2025-01-01: nothing can be price-checked; structure only")
     if (r.get("fwd_rows_from_2026_08_04") or 0) > 0:
@@ -124,7 +136,7 @@ for r in audit:
     prov = ("Dukascopy BID candles (public datafeed, fetched under terms that did not clearly permit automated access; personal research only, never redistributed, never in a product)"
             if store in DUKA else "Binance Vision public klines (CC BY-NC-SA 4.0, personal research)" if store.startswith("FETCHED")
             else "Exness Standard demo terminal bars through MT5's read-only Python API (the Squad's own pinned C:\\MT5-SQUAD terminal, own demo account); Bid-based by platform convention"
-            if store == "MT5SQUAD_2026-12-02"
+            if store in ("MT5SQUAD_2026-12-02", "MT5SQUAD2_2026-12-02")
             else "Dukascopy BID candles (single-feed concatenation of two audited files; personal research only, never redistributed)"
             if store == "MERGED_2026-12-02" else "unknown")
     if verdict == "TRUSTED" and store in DUKA:      # parent decision 2026-11-20: Dukascopy files are TRUSTED-WITH-CAVEAT at best
