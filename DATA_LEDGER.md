@@ -35,6 +35,7 @@ window opened)
 | M15 | 2025-01-01 → 2026-05-27 | sealed — **CONSUMED** | E029 Stage 2 (executed once 2026-07-28); E030 co-reservation released un-consumed. No longer pristine for any future experiment |
 | D1 | 2015-01-01 → 2025-12-31 | screen | E001, E002, E004 |
 | M5 | 2015-01-01 → 2021-12-31 | screen | E001 |
+| M5 | 2015-01-01 → 2025-12-31 | descriptive look | E034 price-process characterisation (Stage 1 started 2026-12-02; computes no strategy outcome, but it is a look — per E034 protocol, E035 may not use EURUSD M5 as its confirm population) |
 
 **Fresh slices (good candidates for new hypotheses):** EURUSD M5 confirm/OOS,
 EURUSD M30 (if cached), any TF on pairs below with `pristine` H1/M15.

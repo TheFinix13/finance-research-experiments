@@ -138,7 +138,7 @@ downstream uses are a future size-down input and the E035 gate.
 
 | ID | Short name | Repo folder | Pre-reg | Notes |
 |---|---|---|---|---|
-| E034 | Scheduled-news price-process characterisation (EURUSD M5) | [E034_news_price_process](experiments/E034_news_price_process/) | this commit (2026-12-02) | **planned** — §3–§6 locked at this commit; Stage 1 (matched-control RV / range / excursion / jump / persistence on the frozen 349-event calendar) not yet run. E035 opens only if H1 AND H3 survive per §6. |
+| E034 | Scheduled-news price-process characterisation (EURUSD M5) | [E034_news_price_process](experiments/E034_news_price_process/) | `2a1ea03` (2026-12-02) | **`characterised` — Stage 1 run 2026-12-02, same day as pre-reg.** All 349 events usable. H1+H2 huge: RV ratio 25.5x (CI 22.0–29.5), range 4.1x, jumps 10.7x, every stop in the grid both directions BH-pass (30-pip stop hit in 29% of event windows vs 2.6% of controls — the banked size-down input). **H3 FAILS**: first-5-min → next-25/55-min Spearman pooled +0.041 (CI spans 0), all six type-horizon combos null, signs disagree across types. **E035 stays closed**; EURUSD M5 burnt as news confirm population. Violence without persistence: size down, don't trade. |
 
 ## M001 program gates (cross-registry visibility)
 
