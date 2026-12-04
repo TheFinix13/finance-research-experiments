@@ -15,6 +15,7 @@
   "TRUSTED-WITH-CAVEAT"
  ],
  "rule": "A loader opens a file only if its entry exists, loadable is true and the file's SHA-256 equals sha256; it applies caveat before returning bars; QUARANTINED and unknown files are refused.",
+ "storage_policy": "Storage policy 2026-12-04: files whose source is Dukascopy (bid candles and anything derived from them) are no longer tracked in git. They live in the private data lake (~/DataLake, mode 700) and are indexed by SHA-256 in data_manifest/dukascopy.jsonl. The sha256 values in this file stay the authority: a loader still opens a file only if its sha256 matches. Working copies under data/ are git-ignored. History before this date still holds 44 files under data/parquet_tier2/ (not purged).",
  "files": {
   "finance-research-experiments/data/fetched_2026-11-20/parquet/BTCUSDT_D1.parquet": {
    "path_rel": "finance-research-experiments/data/fetched_2026-11-20/parquet/BTCUSDT_D1.parquet",

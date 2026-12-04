@@ -124,3 +124,16 @@ Calibration commit policy: bump only via a commit that re-runs
 `calibrate_against_fills(symbol, ...)` and `write_calibration_file(...)`
 on the VM; prior values stay in git history (`09` §6).
 
+
+
+## Dukascopy-derived data: storage policy (2026-12-04)
+
+| Field | Value |
+|---|---|
+| Decision | Fiyin, 2026-12-04: stop tracking Dukascopy-derived files in git; keep them only in the private lake. No consent request, no history purge, no purchase. |
+| Lake | `~/DataLake/dukascopy/` (folder mode 700, outside every git tree and cloud sync). Source licences in `~/DataLake/_manifests/SOURCES.json`. |
+| Manifest | `data_manifest/dukascopy.jsonl` (67 files, SHA-256, rows, span). Re-check with `python3 scripts/datalake/datalake.py verify`; guard with `... guard`. |
+| Git rule | `.gitignore` blocks `data/**/*.parquet`, `.bi5`, `.feather`, `.csv`, `.zip` (calendars excepted) and `*.parquet` everywhere. Exness terminal exports and the Exness depth table are ignored on the same conservative basis. |
+| Loader rule | Unchanged: a loader opens a file only if its `data_trust.json` entry exists and the SHA-256 matches. Working copies stay at their old repo paths, ignored. |
+| Left in history | 44 files under `data/parquet_tier2/` remain in the public history of `multi-agent-ensemble` (not purged). |
+| Status | in force from the commit that adds this row |
