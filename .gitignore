@@ -42,3 +42,10 @@ programs/M001_multi_agent_ensemble/reviews/g7_leave_one_out_post-V/lo1_*/shadow_
 # the agent parquet cache. Consumer studies E020-E025 depend on these but
 # regenerate deterministically — see programs/_shared/counterfactual_replay/README.md)
 programs/_shared/counterfactual_replay/data/*_paths.jsonl
+
+# Vendor price data (Dukascopy, Exness terminal) stays on disk only. Terms of use are unverified, so none of it is committed.
+*.parquet
+/universe/exness_depth_*.csv
+/data/mt5_squad*_2026-12-02/
+/data/merged_2026-12-02/
+/data/parquet_intraday_2026-10-28/
