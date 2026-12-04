@@ -65,7 +65,7 @@ def describe_parquet(path: Path) -> dict:
     except Exception as exc:  # noqa: BLE001
         return {"read_error": str(exc)[:120]}
     out = {"rows": int(len(df)), "columns": [str(c) for c in df.columns]}
-    idx = df.index
+    idx = df["time"] if "time" in df.columns else df.index
     if len(df) and str(idx.dtype).startswith("datetime"):
         out["first"], out["last"] = str(idx.min()), str(idx.max())
     return out
