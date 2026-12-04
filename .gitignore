@@ -61,3 +61,6 @@ data/**/*.zip
 **/cache/**/*.bi5
 !data/calendars/*.csv
 !data/calendars_*/*.csv
+
+# V3 strategy factory: results, tapes, handoff packages and the graveyard stay local
+strategy_factory/state/
