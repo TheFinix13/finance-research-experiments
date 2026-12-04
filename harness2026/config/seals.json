@@ -1,0 +1,13 @@
+{
+  "default_sealed_from": "2025-01-01",
+  "note": "Every price file is sealed from 2025-01-01 onward unless listed. Per-file entries may start the seal earlier or end it. Opening needs ledger.open_seal(study_id, files=[...]) once per study.",
+  "files": {
+    "EURUSD_H4.parquet": {"sealed_from": "2025-01-01", "note": "E005/E010 reserved span 2025-01-01 to 2026-06-09 per DATA_LEDGER.md"},
+    "EURUSD_H1.parquet": {"sealed_from": "2025-01-01"},
+    "EURUSD_D1.parquet": {"sealed_from": "2025-01-01"},
+    "GBPUSD_H4.parquet": {"sealed_from": "2025-01-01", "note": "2015 to 2024 was also consumed by E005/E006; the harness default does not know that, so the demo is plumbing only"},
+    "GBPUSD_D1.parquet": {"sealed_from": "2025-01-01"},
+    "USDCAD_H4.parquet": {"sealed_from": "2025-01-01", "note": "2015 to 2024 was also consumed by E005"},
+    "USDCAD_D1.parquet": {"sealed_from": "2025-01-01"}
+  }
+}
