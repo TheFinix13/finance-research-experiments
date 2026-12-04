@@ -1679,3 +1679,12 @@ v1 builds (no telemetry; round-3 after G7); E009 cross-family;
 Honesty rules: `PROTOCOL_DISCIPLINE.md`. M001 gates: `09` §1.5. Verdict-
 comparator discipline: `07-research-standards.md` §11. v1/v2 discipline:
 `06-blue-lock-doctrine.md` §3.11.5.
+
+## 2026-12-04 — V3 strategy factory built (Cursor agent)
+
+- Cursor agent added `strategy_factory/` on branch `cursor/v3-strategy-factory-2132` (local commit, not pushed, no PR). It is a framework on top of this lab: registered spec intake, shadow replay on a read-only bar mirror, BH-FDR family accounting, random-entry null, kill rules, hash-chained graveyard, and handoff packages for V1 (`CandidateSpec` fields) and V2 (event rule). It reuses `harness2026` and the lab ledger, with no duplicate ledger.
+- 45 unit tests pass (`python -m pytest strategy_factory -q`, lab venv). They use synthetic bars only. No real data or forward span has been run through it, and the demo run and live explorer were not touched.
+- No validated edge exists on any lane; the factory does not change that. Every spec uses the forward span (2026-08-04+) once, at `n_gate`.
+- Open decisions for Fiyin: forward-span use, 0.5 handoff haircut and gate defaults, max shadow specs (20), live bar mirror source, V1/V2 adopting `factory_handoff_v1`, when to push, which pre-registered idea goes first.
+- Spine files (`EXPERIMENTS.md`, `DATA_LEDGER.md`) were not edited; `report` writes draft rows only. `strategy_factory/state/` is git-ignored.
+- Design note: `docs/v3-strategy-factory.md` in the Project store (`/cursor/stores/bc-25c4863c-3f01-4127-817e-d62ac670bdeb/`).
