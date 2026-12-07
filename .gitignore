@@ -42,3 +42,15 @@ programs/M001_multi_agent_ensemble/reviews/g7_leave_one_out_post-V/lo1_*/shadow_
 # the agent parquet cache. Consumer studies E020-E025 depend on these but
 # regenerate deterministically — see programs/_shared/counterfactual_replay/README.md)
 programs/_shared/counterfactual_replay/data/*_paths.jsonl
+
+# Vendor-licensed market data stays out of git (policy 2026-12-04). It lives in the private
+# data lake (~/DataLake); git keeps only hashes in data_manifest/. Check with:
+#   python3 scripts/datalake/datalake.py guard
+data/**/*.parquet
+data/**/*.bi5
+data/**/*.feather
+data/**/*.csv
+data/**/*.zip
+**/cache/**/*.bi5
+!data/calendars/*.csv
+!data/calendars_*/*.csv
