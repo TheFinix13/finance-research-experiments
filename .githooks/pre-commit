@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Block vendor market-data files from entering git.
+set -euo pipefail
+ROOT="$(git rev-parse --show-toplevel)"
+GUARD="$ROOT/scripts/datalake/datalake.py"
+if [[ ! -f "$GUARD" ]]; then
+  echo "datalake guard missing at scripts/datalake/datalake.py" >&2
+  exit 1
+fi
+python3 "$GUARD" guard
