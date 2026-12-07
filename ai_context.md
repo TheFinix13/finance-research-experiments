@@ -1,13 +1,19 @@
-# AI Context — finance research experiments (updated 2026-08-13, Phase AO registered: v1 tape review "big brother review" — weekly corrections ledger, observation-only; plus E033 news-blackout pre-reg on `main`.)
+# AI Context — finance research experiments (updated 2026-12-07)
+
+## 2026-12-07 — H6 branch pushed without vendor data; billing-resume verified Trading_AI_model (Cursor agent)
+
+- Branch `cursor/h6-last30-index-momentum-ad04` rebased on `origin/multi-agent-ensemble` (`4547d7d`), commit `e37dd0a` pushed to GitHub. Study code, protocols, aggregate `h6/out/*.json`, and lake hash lines in `data_manifest/` only; **no** `.parquet`, `.bi5`, or `.npz` in the tree. About 1876 Dukascopy day files stay under `h6/cache/` on disk, ignored via `.gitignore` (`/h6/cache/`, `/h6/data/`, `/h6/mt5_exness/`, `/h6/.venv/`).
+- 4 Dec data-policy rewrite and push for `TheFinix13/Trading_AI_model` (`product` @ `0959164`, `main` @ `6310162`) and FRE ensemble (`edf834e`→`4547d7d`) was already on origin before this session; re-checked 0 ahead. Remaining unpushed: `fre-main` `ledger/datalake-policy-20261204` (1 commit); do **not** push `cursor/v3-strategy-factory-2132` until rebased off old tracked parquet.
+- V1 live agent still paused. No Dukascopy bulk fetch, no Exness/Dukascopy email, no FirstRate spend this session.
 
 ## 2026-12-04 — H6 last-30-minute index momentum tested: negative on Exness, not tradeable (Cursor agent)
 
-Worktree-only work, branch `cursor/h6-last30-index-momentum-ad04`, all under `h6/`, nothing committed or pushed, no trades, no live config change.
+Worktree `finance-research-experiments-wt-h6`, branch `cursor/h6-last30-index-momentum-ad04`, all under `h6/`, no trades, no live config change. Commit and push: see 2026-12-07 bullet.
 - Exness feed (US500/USTEC/US30, 608 sessions, Apr 2024 to Dec 2026): R1 gross -0.61 bp; net -1.84 bp dev (p 0.97), -1.42 bp sealed 2026 (p 0.86). Both gates failed.
 - Dukascopy US500 2015-01-01 to 2018-08-13 (903 sessions, descriptive only): no rule passes; R2 +1.08 and R4 +1.23 bp gross fall to about +0.5 to +0.7 bp net, p about 0.2. Study A as registered is data-blocked (Dukascopy throttle).
 - Contrarian R4 lead failed on the old block. No volatility gradient. News days positive in both samples but not significant (p 0.13, 0.17).
 - Protocol and five amendments with hashes: `h6/PROTOCOL*.md`, `h6/PROTOCOL.sha256`. Full report: parent store `docs/last-30-min-index-momentum-test.md`.
-- Cautions: `h6/cache/*.bi5` (Dukascopy raw files) and `h6/mt5_exness/` are untracked and not ignored, so never `git add .`. Dukascopy bulk fetching is on hold pending written consent. I once attached the MT5 API to the real-account terminal (read the server name only, nothing else touched).
+- Cautions: never `git add .` under `h6/` (raw cache and MT5 exports stay ignored). Dukascopy bulk fetching is on hold pending written consent. I once attached the MT5 API to the real-account terminal (read the server name only, nothing else touched).
 
 ## 2026-09-29 — Working pattern for the next session (Cursor agent, Fiyin's instruction)
 
