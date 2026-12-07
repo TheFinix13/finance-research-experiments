@@ -144,3 +144,17 @@ not been pre-registered. E026–E030 are consumed IDs (E026 landed
 **Do not:** flip `LiveConfig.partial_exits`, wire `agent/live/exit_manager.py`,
 or narrow the 1.5R TP without a fresh pre-registration and full agent
 validation chain re-run. Honesty rules binding per `PROTOCOL_DISCIPLINE.md`.
+
+## 4) Agent log (append-only)
+
+- **2026-12-07 (cursor):** Data-policy batch. `main` has ledger note +
+  `datalake.py` guard, manifests, `.githooks/pre-commit`, and GitHub
+  Action `datalake-guard`. `multi-agent-ensemble` tip tracks only the
+  three news-calendar fixture parquets; vendor bars live in
+  `~/DataLake` with hashes in `data_manifest/`. Factory branch
+  `cursor/v3-strategy-factory-2132` rebuilt onto that clean tip and
+  pushed. `Trading_AI_model` set private. FRE stays public; history
+  purge deferred. Dukascopy consent email sent; Exness draft left for
+  Fiyin. FirstRate FX Majors not buying — Exness archive preferred.
+  Mac `core.hooksPath=.githooks`; PC has a stub parquet-block hook
+  (no FRE clone there yet).
