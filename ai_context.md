@@ -1,5 +1,14 @@
 # AI Context — finance research experiments (updated 2026-08-13, Phase AO registered: v1 tape review "big brother review" — weekly corrections ledger, observation-only; plus E033 news-blackout pre-reg on `main`.)
 
+## 2026-12-04 — H6 last-30-minute index momentum tested: negative on Exness, not tradeable (Cursor agent)
+
+Worktree-only work, branch `cursor/h6-last30-index-momentum-ad04`, all under `h6/`, nothing committed or pushed, no trades, no live config change.
+- Exness feed (US500/USTEC/US30, 608 sessions, Apr 2024 to Dec 2026): R1 gross -0.61 bp; net -1.84 bp dev (p 0.97), -1.42 bp sealed 2026 (p 0.86). Both gates failed.
+- Dukascopy US500 2015-01-01 to 2018-08-13 (903 sessions, descriptive only): no rule passes; R2 +1.08 and R4 +1.23 bp gross fall to about +0.5 to +0.7 bp net, p about 0.2. Study A as registered is data-blocked (Dukascopy throttle).
+- Contrarian R4 lead failed on the old block. No volatility gradient. News days positive in both samples but not significant (p 0.13, 0.17).
+- Protocol and five amendments with hashes: `h6/PROTOCOL*.md`, `h6/PROTOCOL.sha256`. Full report: parent store `docs/last-30-min-index-momentum-test.md`.
+- Cautions: `h6/cache/*.bi5` (Dukascopy raw files) and `h6/mt5_exness/` are untracked and not ignored, so never `git add .`. Dukascopy bulk fetching is on hold pending written consent. I once attached the MT5 API to the real-account terminal (read the server name only, nothing else touched).
+
 ## 2026-09-29 — Working pattern for the next session (Cursor agent, Fiyin's instruction)
 
 When work resumes, follow `brain-box/meta/working-pattern.md`: one work

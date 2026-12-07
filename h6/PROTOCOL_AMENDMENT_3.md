@@ -1,0 +1,10 @@
+# H6 amendment 3 (4 Dec 2026, still before any return, signal or P&L was computed)
+
+The Dukascopy feed blocked the fetcher a second time after about 340 requests in about 4 minutes, and each block lasts 20 to 25 minutes. Finishing even the US500-only file set at the pace the feed allows takes hours. Study B (Exness-native M15) is ready now and answers the question that matters most (does it pay on the feed that would be traded, after the actual spread). So the order and the Study A windows change. The rules, definitions, gates, cost scenarios and statistics do not.
+
+1. **Study B is opened first**: B-dev, then B-sealed (2026). The contamination worry in amendment 2 (B's 2025-26 days are also in A's old sealed span) goes away because Study A no longer touches 2023-06-26 or later.
+2. **Study A (Dukascopy M1, US500) is cut to the time before Study B starts.** Window 2015-01-01 to 2023-06-25. Screen 2015-01-01 to 2019-12-31. Confirm 2020-01-01 to 2023-06-25. There is no A-sealed split: Study B's period is the out-of-time test. Gates G1 to G4 apply to US500-R1 in A (G5 is replaced by Study B's gate B2 below). A stage runs only if US500 has valid signals on at least 95% of its sessions; otherwise it is reported as data-blocked and nothing is substituted. A is run after B, and B may not be adjusted because of A.
+3. **Study B verdict gates** (as in amendment 2): B1 on B-dev, B2 on B-sealed, both on US3-R1 after actual spread. A single-name check on US500m-R1 is reported next to it.
+4. **Overall verdict.** Survives and tradeable only if B1 and B2 pass and the net edge at 2025-26 spreads is positive for the pooled B-dev + B-sealed sample. A's job is context: whether the anomaly existed before 2023 and whether it decayed. A failing A with a passing B is reported as "recent-only, unexplained by a pre-2023 track record", which weakens the case but is not a veto. A passing A with a failing B is reported as "real historically, not tradeable now".
+
+No gate threshold was loosened, no instrument or rule was added, and no result of any kind has been seen.

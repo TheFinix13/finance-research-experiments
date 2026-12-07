@@ -61,3 +61,12 @@ data/**/*.zip
 **/cache/**/*.bi5
 !data/calendars/*.csv
 !data/calendars_*/*.csv
+
+# h6 study (index momentum): raw Dukascopy day files, decoded M1 frames and Exness terminal exports stay on disk only
+# (policy 2026-12-04; copies and hashes are in the private data lake, see data_manifest/).
+/h6/cache/
+/h6/data/
+/h6/mt5_exness/
+/h6/.venv/
+/h6/.pytest_cache/
+/h6/heartbeat.jsonl
